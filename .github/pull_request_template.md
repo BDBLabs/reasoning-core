@@ -21,6 +21,8 @@
 - [ ] Core engine (domain-agnostic)
 - [ ] Medical domain
 - [ ] Business domain
+- [ ] Meeting domain
+- [ ] Web server or web UI
 - [ ] API layer
 - [ ] Knowledge graph
 - [ ] Other: ___________
@@ -31,7 +33,7 @@
 
 - [ ] All existing tests pass
 - [ ] Added new tests for changes
-- [ ] Coverage remains >= 80%
+- [ ] Coverage stays at or above the `pyproject.toml` gate
 - [ ] Tested manually with sample data
 
 ## Checklist
@@ -57,5 +59,7 @@ Drafting-Model: <!-- exact model name/version, or N/A -->
 Reviewing-Model: <!-- different exact model name/version, or N/A -->
 Cross-Model-Review: <!-- completed or not-required -->
 Review-Commit-SHA: <!-- exact reviewed PR head SHA, or N/A -->
+Review-Verdict: <!-- approved, changes-requested, or N/A -->
 
 <!-- If AI-Drafted: yes, a different model must review the final head SHA before merge. -->
+<!-- The authoring AI may merge only when that review approved the current head with no blocking findings. See CONTRIBUTING.md. -->

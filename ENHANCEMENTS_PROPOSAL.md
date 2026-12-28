@@ -1,5 +1,8 @@
 # Comprehensive Enhancement Proposals for Reasoning Core
 
+> **Historical document.** Written in January 2026 against an earlier state of the code. It is kept for the record and
+> may not match the current code. For the current state, see [README.md](README.md) and [CHANGELOG.md](CHANGELOG.md).
+
 ## Overview
 
 Based on codebase analysis, here are prioritized enhancements that would significantly improve Reasoning Core's functionality, user experience, and capabilities.

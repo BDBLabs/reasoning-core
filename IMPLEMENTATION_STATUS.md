@@ -1,5 +1,8 @@
 # Implementation Status
 
+> **Historical document.** Written in January–October 2026 against an earlier state of the code. It is kept for the record and
+> may not match the current code. For the current state, see [README.md](README.md) and [CHANGELOG.md](CHANGELOG.md).
+
 > **Status note (2026-10-15):** This document predates the P0 fixes (see the
 > recent pull requests). Several "✅ Complete" items below described code that
 > could not previously run — the web package did not even import. Treat this

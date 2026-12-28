@@ -51,7 +51,8 @@ This directory contains interactive Jupyter notebooks demonstrating how to use r
 ### Install Dependencies
 
 ```bash
-pip install -r requirements.txt
+pip install -e .            # from the repository root
+pip install jupyter
 ```
 
 ### Run Notebooks
@@ -86,7 +87,7 @@ Sample data files are provided in the `data/` directory:
 - [Main README](../README.md) - Library overview
 - [API Documentation](../docs/api.md) (coming soon)
 - [Contributing Guide](../CONTRIBUTING.md)
-- [GitHub Repository](https://github.com/Excelsior2026/reasoning-core)
+- [GitHub Repository](https://github.com/BDBLabs/reasoning-core)
 
 ## ❓ Questions?
 

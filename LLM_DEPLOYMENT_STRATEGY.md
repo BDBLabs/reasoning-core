@@ -1,5 +1,8 @@
 # LLM Deployment Strategy for Reasoning Core
 
+> **Historical document.** Written in January 2026 against an earlier state of the code. It is kept for the record and
+> may not match the current code. For the current state, see [README.md](README.md) and [CHANGELOG.md](CHANGELOG.md).
+
 ## Local Model Installation Options
 
 ### Option 1: Ollama with Bundled Model (Recommended)

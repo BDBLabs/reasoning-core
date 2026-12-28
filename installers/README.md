@@ -6,8 +6,10 @@ Cross-platform installer packages for Reasoning Core that automatically install 
 
 ### For Users
 
-**macOS**: Download and double-click `ReasoningCore-0.1.0-macos.pkg`  
-**Windows**: Download and run `ReasoningCore-0.1.0-windows-setup.exe` as Administrator
+No prebuilt installer packages are published for this repository. Build one with the steps below, then:
+
+**macOS**: double-click `ReasoningCore-0.1.0-macos.pkg`  
+**Windows**: run `ReasoningCore-0.1.0-windows-setup.exe` as Administrator
 
 ### For Developers
 
