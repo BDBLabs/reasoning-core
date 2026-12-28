@@ -1,5 +1,8 @@
 # Security and Code Quality Fixes
 
+> **Historical document.** Written in January–October 2026 against an earlier state of the code. It is kept for the record and
+> may not match the current code. For the current state, see [README.md](README.md) and [CHANGELOG.md](CHANGELOG.md).
+
 > **Status note (2026-10-15):** Written against a web layer that could not
 > previously be imported (fixed in the P0 pull request). Treat the "✅" marks
 > below as intended controls that still require verification, not as a

@@ -8,7 +8,7 @@ Thank you for your interest in contributing to reasoning-core! This document pro
 
 ```bash
 # Clone the repository
-git clone https://github.com/Excelsior2026/reasoning-core.git
+git clone https://github.com/BDBLabs/reasoning-core.git
 cd reasoning-core
 
 # Create virtual environment
@@ -16,7 +16,7 @@ python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 
 # Install in development mode
-pip install -e ".[dev]"
+pip install -e ".[dev]"          # add ,web for the web layer: ".[dev,web]"
 
 # Install pre-commit hooks
 pre-commit install
@@ -70,7 +70,7 @@ pre-commit run --all-files
 Follow [Conventional Commits](https://www.conventionalcommits.org/):
 
 ```
-feat: add new domain plugin for legal reasoning
+feat: add a new domain plugin
 fix: correct relationship detection in medical domain
 docs: update API documentation for knowledge graph
 test: add edge case tests for concept extraction
@@ -89,7 +89,7 @@ refactor: simplify chain builder logic
 ### PR Requirements
 
 - ✅ All tests pass
-- ✅ Coverage remains >= 80%
+- ✅ Coverage stays at or above the gate in `pyproject.toml` (currently 65%, web layer excluded)
 - ✅ Code is formatted (black, isort)
 - ✅ No linting errors (flake8)
 - ✅ Documentation updated (if applicable)
@@ -99,7 +99,7 @@ refactor: simplify chain builder logic
 
 ### New Domain Plugins
 
-We welcome domain plugins! Good candidates:
+The package ships Medical, Business and Meeting domains. Examples of domains that do not exist yet:
 
 - **Legal**: Case law reasoning, precedent analysis
 - **Engineering**: Technical documentation, architecture decisions
@@ -134,7 +134,7 @@ We welcome domain plugins! Good candidates:
 - CLI tool for reasoning extraction
 - Jupyter notebook extensions
 - IDE plugins (VS Code, PyCharm)
-- Export formats (GraphML, Cypher)
+- More export formats (JSON, DOT, GraphML and Cytoscape already exist; Cypher does not)
 
 ## 🧪 Testing Guidelines
 
@@ -163,8 +163,8 @@ class TestFeature:
 
 ### Test Coverage
 
-- **Minimum**: 80% overall coverage (enforced by CI)
-- **Target**: 90%+ for new code
+- **Minimum**: the `fail_under` value in `pyproject.toml` (currently 65%; the web layer is excluded). Do not lower it.
+- **Target**: higher for new code
 - **Focus**: Edge cases, error handling, domain logic
 
 ### Test Types
@@ -232,9 +232,35 @@ Use the feature request template and describe:
 ## 🤝 Code Review Process
 
 1. **Automated checks**: CI must pass
-2. **Maintainer review**: Code quality, design
+2. **Review**: code quality and design. AI-drafted pull requests also need the
+   cross-model review described in [AI_ATTRIBUTION.md](AI_ATTRIBUTION.md)
 3. **Feedback**: Address comments
-4. **Approval**: Merge when approved
+4. **Merge**: see the merge rule below
+
+### Merge rule for AI-authored pull requests
+
+1. **Clean approval: the author may merge.** The AI that authored a pull
+   request may merge it itself when a **different model** has reviewed the
+   **current head commit**, **approved** it, and reported **no blocking
+   findings**. This applies to every kind of change, including security
+   controls, CI workflows and licensing. Any push after that review needs a
+   new review before merging.
+2. **Blocking findings: the owner merges.** If the reviewer reports one or
+   more blocking findings, the authoring AI must:
+   - confirm or refute **each** blocking finding in writing on the pull
+     request, giving its reasons;
+   - fix the findings it confirms;
+   - have a **third model**, different from both the authoring model and the
+     first reviewer, review the corrections.
+
+   After that, the pull request is **not** self-merged. Merging needs the
+   repository owner's approval.
+3. **No reviewer available:** the pull request stays open.
+
+Record each reviewer, the commit it reviewed and its verdict in the PR body
+(`Reviewing-Model`, `Review-Commit-SHA`, `Review-Verdict`). This rule adds to
+[AI_ATTRIBUTION.md](AI_ATTRIBUTION.md); it does not replace its attribution or
+review requirements.
 
 ## 📜 License
 
@@ -251,7 +277,7 @@ Contributors are recognized in:
 
 - **Discussions**: GitHub Discussions for questions
 - **Issues**: GitHub Issues for bugs and features
-- **Email**: billparris@gmail.com for private inquiries
+- **Email**: bill@bageltech.net for private inquiries
 
 ---
 

@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Documentation
+- README rewritten to match the code: accurate install story (clone only, no
+  published installers or PyPI package), the real `process_text` result keys,
+  the full domain pattern lists, the correct `Node`/`Edge` import path, LLM
+  and web server settings, and a map of current and historical documents
+- Historical review and proposal documents marked as historical
+- CONTRIBUTING: coverage gate corrected to the `pyproject.toml` value (65%),
+  repository URL updated, merge rule for AI-authored pull requests added
+- Repository links updated from `Excelsior2026/reasoning-core` to
+  `BDBLabs/reasoning-core`
+
 ### Security
 - State-changing endpoints (`/api/analyze/*`, `/api/cache/clear`,
   `/api/domains` create/delete/test) and the progress stream
@@ -94,5 +105,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Python packaging configuration
 - Comprehensive documentation
 
-[Unreleased]: https://github.com/Excelsior2026/reasoning-core/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Excelsior2026/reasoning-core/releases/tag/v0.1.0
+[Unreleased]: https://github.com/BDBLabs/reasoning-core/commits/main
+[0.1.0]: https://github.com/BDBLabs/reasoning-core/blob/main/CHANGELOG.md#010---2026-01-03

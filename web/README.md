@@ -62,11 +62,22 @@ npm run build
 
 ## API Endpoints
 
-- `POST /api/analyze/text` - Analyze text directly
-- `POST /api/analyze/file` - Upload and analyze document
-- `POST /api/analyze/url` - Scrape and analyze website
-- `GET /api/results/{task_id}` - Get analysis results
+Endpoints marked 🔒 require credentials when `REASONING_CORE_AUTH_ENABLED=true`.
+The interactive list is at `http://localhost:8000/docs` while the server runs.
+
 - `GET /api/health` - Health check
+- `POST /api/analyze/text` 🔒 - Analyze text (returns a `task_id`)
+- `POST /api/analyze/file` 🔒 - Upload and analyze a document
+- `POST /api/analyze/url` 🔒 - Scrape and analyze a web page
+- `POST /api/analyze/batch` 🔒 - Analyze several inputs
+- `GET /api/progress/{task_id}` 🔒 - Progress stream (server-sent events)
+- `GET /api/results/{task_id}` - Get analysis results
+- `GET /api/analytics/{task_id}` - Statistics for a result
+- `POST /api/search` - Search results
+- `GET /api/export/{task_id}/markdown`, `/pdf`, `/html` - Export a result
+- `GET /api/domains`, `GET /api/domains/{domain_id}` - List or read domains
+- `POST /api/domains` 🔒, `DELETE /api/domains/{domain_id}` 🔒, `POST /api/domains/{domain_id}/test` 🔒 - Manage custom domains
+- `GET /api/cache/stats`, `POST /api/cache/clear` 🔒 - Result cache
 
 ## Usage Example
 

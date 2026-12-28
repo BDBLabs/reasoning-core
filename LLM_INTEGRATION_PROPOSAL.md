@@ -1,5 +1,8 @@
 # Lightweight LLM Integration Proposal for Reasoning Core
 
+> **Historical document.** Written in January 2026 against an earlier state of the code. It is kept for the record and
+> may not match the current code. For the current state, see [README.md](README.md) and [CHANGELOG.md](CHANGELOG.md).
+
 ## Executive Summary
 
 **Yes, Reasoning Core would significantly benefit from a lightweight LLM integration.** The current pattern-based approach is solid but has limitations that an LLM could address, particularly in semantic understanding, implicit relationship detection, and handling domain variations.

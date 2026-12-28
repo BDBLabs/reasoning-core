@@ -1,5 +1,8 @@
 # Review Summary: reasoning-core
 
+> **Historical document.** Written in January 2026 against an earlier state of the code. It is kept for the record and
+> may not match the current code. For the current state, see [README.md](README.md) and [CHANGELOG.md](CHANGELOG.md).
+
 **Quick Reference Summary** of functionality and code review findings.
 
 ## 🔴 Critical Security Issues
