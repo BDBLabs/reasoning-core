@@ -62,4 +62,4 @@ Review-Commit-SHA: <!-- exact reviewed PR head SHA, or N/A -->
 Review-Verdict: <!-- approved, changes-requested, or N/A -->
 
 <!-- If AI-Drafted: yes, a different model must review the final head SHA before merge. -->
-<!-- The authoring AI may merge only when that review approved the current head with no blocking findings. See CONTRIBUTING.md. -->
+<!-- The authoring AI may merge only when that review approved the current head with no blocking findings. If it found blockers: answer each one, fix the confirmed ones, get a third model's review, then the owner merges. See CONTRIBUTING.md. -->

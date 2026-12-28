@@ -239,15 +239,28 @@ Use the feature request template and describe:
 
 ### Merge rule for AI-authored pull requests
 
-The AI that authored a pull request may merge it itself when a **different
-model** has reviewed the **current head commit** of that pull request,
-**approved** it, and reported **no blocking findings**. Any push after that
-review needs a new review before merging. If the reviewer requests changes,
-reports a blocking finding, or no different-model reviewer is available, the
-pull request stays open for the repository owner. Record the reviewer and its
-verdict in the PR body (`Reviewing-Model`, `Review-Commit-SHA`,
-`Review-Verdict`). This rule adds to [AI_ATTRIBUTION.md](AI_ATTRIBUTION.md);
-it does not replace its attribution or review requirements.
+1. **Clean approval: the author may merge.** The AI that authored a pull
+   request may merge it itself when a **different model** has reviewed the
+   **current head commit**, **approved** it, and reported **no blocking
+   findings**. This applies to every kind of change, including security
+   controls, CI workflows and licensing. Any push after that review needs a
+   new review before merging.
+2. **Blocking findings: the owner merges.** If the reviewer reports one or
+   more blocking findings, the authoring AI must:
+   - confirm or refute **each** blocking finding in writing on the pull
+     request, giving its reasons;
+   - fix the findings it confirms;
+   - have a **third model**, different from both the authoring model and the
+     first reviewer, review the corrections.
+
+   After that, the pull request is **not** self-merged. Merging needs the
+   repository owner's approval.
+3. **No reviewer available:** the pull request stays open.
+
+Record each reviewer, the commit it reviewed and its verdict in the PR body
+(`Reviewing-Model`, `Review-Commit-SHA`, `Review-Verdict`). This rule adds to
+[AI_ATTRIBUTION.md](AI_ATTRIBUTION.md); it does not replace its attribution or
+review requirements.
 
 ## 📜 License
 
