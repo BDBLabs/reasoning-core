@@ -264,7 +264,7 @@ Contributors are recognized in:
 
 - **Discussions**: GitHub Discussions for questions
 - **Issues**: GitHub Issues for bugs and features
-- **Email**: billparris@gmail.com for private inquiries
+- **Email**: bill@bageltech.net for private inquiries
 
 ---
 

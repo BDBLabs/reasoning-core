@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "Proprietary"}
 authors = [
-    {name = "Excelsior2026", email = "billparris@gmail.com"}
+    {name = "Excelsior2026", email = "bill@bageltech.net"}
 ]
 keywords = [
     "reasoning",
